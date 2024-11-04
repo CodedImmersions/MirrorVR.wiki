@@ -25,3 +25,9 @@ MirrorVR is a Mirror Plugin but for VR. It uses an edited version of the [Epic O
 
 
    ![](https://github.com/user-attachments/assets/02401a0f-be56-4180-b52b-6eb53242bc7e)
+
+7. Now name your product, it should be your game's name. Then, hit the blue `Create` button.
+
+
+   ![image](https://github.com/user-attachments/assets/be5e2c5d-1092-4039-8df1-ed59ec0e149b)
+
