@@ -114,4 +114,20 @@ MirrorVR is a Mirror Plugin but for VR. It uses an edited version of the [Epic O
 23. Now at the top left of your screen, hit the black `Back to Epic Account Services` button.
 
 
-   ![image](https://github.com/user-attachments/assets/4c757080-2945-4206-894b-ce74583da288)
+   ![image](https://github.com/user-attachments/assets/cfabf8b7-a044-45be-b4d0-1c3acb685b9c)
+
+24. Now go back to the `Product Settings` tab.
+
+
+   ![image](https://github.com/user-attachments/assets/acb519b7-83fb-4721-856c-d57991803f94)
+
+25. Now scroll down, and you should see all of your keys.
+> [!CAUTION]
+> **DO NOT** share your keys with __ANYONE__!
+
+   ![image](https://github.com/user-attachments/assets/2fcf3824-a191-4b4d-882f-380f558cbe45)
+
+26. Now put all of your keys into the `MirrorVRManager` script in Unity.
+
+
+   ![image](https://github.com/user-attachments/assets/e304c5be-adc4-4184-aeb4-e15747fbb36f)
