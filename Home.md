@@ -46,7 +46,7 @@ MirrorVR is a Mirror Plugin but for VR. It uses an edited version of the [Epic O
 
    ![image](https://github.com/user-attachments/assets/6c6a23e4-c7c0-499d-a6d9-44f13bcb626d)
 
-11. Now once you get this popup, hit `Review & Accept`. Now scroll all the way down to the bottom to the text on the left-hand side, then on the bottom right, hit `Accept`.
+11. Now once you get this popup, hit `Review & Accept`. Now scroll down to the bottom to the text on the left-hand side, then on the bottom right, hit `Accept`.
 
 
    ![image](https://github.com/user-attachments/assets/0628aae1-295b-4d21-9191-817624ddf1d9)
@@ -81,7 +81,7 @@ MirrorVR is a Mirror Plugin but for VR. It uses an edited version of the [Epic O
 
    ![image](https://github.com/user-attachments/assets/d8cd5cb5-8577-4517-8871-63018dcd37ca)
 
-17. Review and accept the terms again like we did on step 11.
+17. Review and accept the terms again as we did on step 11.
 
 
    ![image](https://github.com/user-attachments/assets/7111d75d-b0ba-482e-8268-32bfb511e087)
