@@ -123,7 +123,7 @@ MirrorVR is a Mirror Plugin but for VR. It uses an edited version of the [Epic O
 
 26. Now scroll down, and you should see all of your keys.
 > [!CAUTION]
-> **DO NOT** share your keys with __ANYONE__!
+> **DO NOT** share your keys with <ins>ANYONE</ins>!
 
    ![image](https://github.com/user-attachments/assets/2fcf3824-a191-4b4d-882f-380f558cbe45)
 
