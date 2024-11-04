@@ -41,7 +41,7 @@ MirrorVR is a Mirror Plugin but for VR. It uses an edited version of the [Epic O
 
    ![image](https://github.com/user-attachments/assets/046ad9ac-a990-4363-b3c9-99a32da4a3a4)
 
-10. Now towards the center of your screen, click the `Clients` tab.
+10. Now towards the center of your screen, click the `Clients` tab. 
 
 
    ![image](https://github.com/user-attachments/assets/6c6a23e4-c7c0-499d-a6d9-44f13bcb626d)
