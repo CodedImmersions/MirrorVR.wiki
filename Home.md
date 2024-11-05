@@ -189,3 +189,15 @@ MirrorVR is a Mirror Plugin but for VR. It uses an edited version of the [Epic O
 
 
    ![image](https://github.com/user-attachments/assets/e108cebb-202d-4c66-b105-6ec043bdf632)
+
+42. Now go back to your browser, and now go to the `API` tab, just above `Test Users`.
+
+
+   ![image](https://github.com/user-attachments/assets/88b33cf2-4cd7-4417-8ab9-8158e569915b)
+
+43. Now copy the `App ID`, go back into Unity, paste the app ID in both slots, then hit the login button below.
+
+
+   ![image](https://github.com/user-attachments/assets/8f2b9304-cc4e-4d95-8a37-bd0098491362)
+
+44. 
