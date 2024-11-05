@@ -196,8 +196,25 @@ MirrorVR is a Mirror Plugin but for VR. It uses an edited version of the [Epic O
    ![image](https://github.com/user-attachments/assets/88b33cf2-4cd7-4417-8ab9-8158e569915b)
 
 43. Now copy the `App ID`, go back into Unity, paste the app ID in both slots, then hit the login button below.
+> [!CAUTION]
+> **DO NOT** share your keys with <ins>ANYONE</ins>!
 
 
    ![image](https://github.com/user-attachments/assets/8f2b9304-cc4e-4d95-8a37-bd0098491362)
 
-44. 
+44. Now one more thing in the Epic Dev Dashboard. Make sure you are still in `Product Settings`, and then go to the `Identity Providers` tab.
+
+
+   ![image](https://github.com/user-attachments/assets/02305f9a-62f5-419e-b5da-a468c576666c)
+
+45. Now hit the blue `Add Identity Provider` button.
+
+
+   ![image](https://github.com/user-attachments/assets/dd815da2-11b6-416d-83bd-a6695c75250f)
+
+46. Make the identity provider `Oculus`, write a description, make the Environment `Quest`, and put in your App ID and App Secret back from the Meta APIs tab, then hit `Save & Exit` at the bottom of your screen.
+> [!CAUTION]
+> **DO NOT** share your keys with <ins>ANYONE</ins>!
+
+
+   ![image](https://github.com/user-attachments/assets/28dbbf0e-65d2-41c9-80c8-7ec221c19c7d)
