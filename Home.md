@@ -131,3 +131,61 @@ MirrorVR is a Mirror Plugin but for VR. It uses an edited version of the [Epic O
 
 
    ![image](https://github.com/user-attachments/assets/e304c5be-adc4-4184-aeb4-e15747fbb36f)
+
+28. Now we need to set up a few things with Meta, to make this secure. Make sure you have the [Meta XR All-in-One SDK](https://assetstore.unity.com/packages/tools/integration/meta-xr-all-in-one-sdk-269657) installed in your project.
+
+29. Now at the top of Unity, go to the `Meta` or `Oculus` tab, depending on what version you have, then `Platform`, then `Edit Settings`. Now a window should be open in the Inspector.
+
+
+   ![image](https://github.com/user-attachments/assets/a1db1a19-044a-4f54-b273-a73da86b8ce5)
+
+30. Now depending on whether your game is already on app lab or not, your app IDs might not be filled in. Let's go ahead and fill all of it in. Hit the `Create / Find your app on developer.oculus..com/manage` button, and sign in when the tab opens.
+
+
+   ![image](https://github.com/user-attachments/assets/1468fb1f-f1fd-4d8d-a88a-f1b9574421b2)
+
+31. Now create an app or use an existing app, and open it.
+
+32. Now we have a few things to do here. On the left side of your screen, go under the `Requirements` tab, and hit the `Data Use Checkup tab.`
+
+
+   ![image](https://github.com/user-attachments/assets/0ad21062-2643-4786-8e91-98e1ef5d3d71)
+
+33. You may have to do Age group self-certification first, go ahead and do that. If you have to do it, there will be a warning at the top of your screen. If you don't see it, you can go ahead and move to step 34!
+
+34. Now we want to make sure you have `User ID` and `User Profile` enabled, or EOS will not work correctly. Hit the add button to the right of the `User ID` label, let's do that first.
+
+
+   ![image](https://github.com/user-attachments/assets/ca964506-1798-47eb-b8d6-6edd4581068e)
+
+35. Now under Usage, select `Use Peer-to-Peer Networking`, and then write a description about your use case, then hit `Add to request`.
+
+
+   ![image](https://github.com/user-attachments/assets/3585119d-41d4-4e59-9cb4-41d9ee065515)
+
+36. Now we do the same, but for `User Profile`.
+
+
+   ![image](https://github.com/user-attachments/assets/ab01e650-cd70-430c-b3be-b43297d1b254)
+
+37. Now at the top right of your screen, hit the blue `Submit requests` button, and do the whole form thing that pops up. Then wait to move to step 38 until you are approved. It shouldn't take too long, usually, it's at most 20 minutes.
+
+
+   ![image](https://github.com/user-attachments/assets/477a8bad-f944-405f-ad57-7a3a556bc1e8)
+
+38. Now that you have the Data Use Checkup stuff done, go to the `Development` dropdown, then the `Test Users` tab.
+
+
+   ![image](https://github.com/user-attachments/assets/3f214212-9291-485b-8ec7-f2822659e1cf)
+
+39. Now at the top right of your screen, hit the green `Add Test User` button.
+
+
+   ![image](https://github.com/user-attachments/assets/6dfaad4d-426b-465c-9cdb-a81061691690)
+
+40. Configure it how you want, but make sure you put your password somewhere for later, then hit `Submit` at the bottom.
+
+41. Now copy the email in the email column, paste it into the `Test User Email` slot, and put your password in the `Test User Password` slot. Don't hit login yet, because now we need to get some credentials.
+
+
+   ![image](https://github.com/user-attachments/assets/e108cebb-202d-4c66-b105-6ec043bdf632)
