@@ -56,7 +56,7 @@ _Examples:_
 
 This the most efficient way of creating a lobby and we strongly recommend to use this instead of `MirrorVRManager.CreateLobby`.
 
-This will try to create a room but if the lobby with the code already exists this will join that room.
+This will try to create a room but if the lobby with the code already exists the client will join that room.
 
 In order to call this method the client needs to be logged in. 
 
