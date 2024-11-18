@@ -9,5 +9,10 @@ This is about explaining features, not installing Mirror Vr. You can find the in
 * Player
 * Basic Networking Functions
 
+### Lobby
 
+### Host Migration
 
+### Player
+
+### Basic Networking Functions
