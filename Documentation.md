@@ -12,6 +12,8 @@ This is about explaining features, not installing Mirror Vr. You can find the in
 ### Lobby
 **Creating a room**
 
+Creates a new lobby with a specified code and joins to client to it.
+
 In order to call this method the client needs to be logged in. 
 
 Calling this method while in an active lobby will disconnect the client from the lobby.
@@ -21,9 +23,24 @@ _Arguments:_
 
 _Examples:_
 
-`MirrorVRManager.CreateLobby("Example Lobby");`
+* `MirrorVRManager.CreateLobby("Example Lobby");`
+
 
 **Joining a lobby**
+
+Makes the client join a specific lobby using a code.
+
+The lobby to join must exist.
+
+In order to call this method the client needs to be logged in. 
+
+Calling this method while in an active lobby will disconnect the client from the lobby.
+
+_Arguments:_
+1. `string roomcode` _The lobby code of the target lobby to join._
+
+_Examples:_
+* `MirrorVRManager.JoinLobby("Example Lobby");`
 
 ### Host Migration
 
