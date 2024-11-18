@@ -15,6 +15,10 @@ This is about explaining features, not installing Mirror Vr. You can find the in
 
 **Creating a room**
 
+**WARNING WE STRONGLY RECOMMEND TO NOT USE THIS METHOD, USE `MirrorVRManager.JoinOrCreateLobby` INSTEAD**
+
+Can cause room duplicates.
+
 Creates a new lobby with a specified code and joins to client to it.
 
 In order to call this method the client needs to be logged in. 
@@ -47,6 +51,16 @@ _Examples:_
 * `MirrorVRManager.JoinLobby("Example Lobby");`
 
 ***
+
+**Join or create lobby**
+
+This the most efficient way of creating a lobby and we strongly recommend to use this instead of `MirrorVRManager.CreateLobby`.
+
+This will try to create a room but if the lobby with the code already exists this will join that room.
+
+In order to call this method the client needs to be logged in. 
+
+Calling this method while in an active lobby will disconnect the client from the lobby.
 
 ### Host Migration
 
