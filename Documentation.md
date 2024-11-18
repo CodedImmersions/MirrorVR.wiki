@@ -1,1 +1,4 @@
-Hello this is the documentation about Mirror VR.
+### Mirror VR Documentation
+
+Hello this is the documentation for Mirror VR.
+
