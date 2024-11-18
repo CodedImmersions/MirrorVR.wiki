@@ -62,6 +62,8 @@ In order to call this method the client needs to be logged in.
 
 Calling this method while in an active lobby will disconnect the client from the lobby.
 
+***
+
 ### Host Migration
 
 ### Player
