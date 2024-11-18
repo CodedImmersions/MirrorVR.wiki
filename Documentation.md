@@ -68,6 +68,8 @@ Calling this method while in an active lobby will disconnect the client from the
 
 ### Player
 
+***
+
 **Setting the local player's color**
 
 This will change the local player's color to the preferred color.
@@ -77,5 +79,7 @@ _Arguments:_
 
 _Example:_
 * `MirrorVRManager.SetColor(new Color(255, 255, 255));`
+
+***
 
 ### Basic Networking Functions
