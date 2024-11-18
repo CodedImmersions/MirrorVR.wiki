@@ -3,3 +3,5 @@ MirrorVR is a Mirror Plugin but for VR. It uses an edited version of the [Epic O
 
 # Contents
 - [Installation](https://github.com/TheTechWiz5305/MirrorVR/wiki/Installation)
+
+- [Documentation(https://github.com/TheTechWiz5305/MirrorVR/wiki/Documentation)
