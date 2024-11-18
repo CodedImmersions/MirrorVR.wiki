@@ -66,6 +66,8 @@ Calling this method while in an active lobby will disconnect the client from the
 
 ### Host Migration
 
+***
+
 ### Player
 
 ***
@@ -83,3 +85,5 @@ _Example:_
 ***
 
 ### Basic Networking Functions
+
+***
