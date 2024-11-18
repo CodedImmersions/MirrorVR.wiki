@@ -5,9 +5,9 @@ This is about explaining features, not installing Mirror Vr. You can find the in
 
 ## Contents
 * [Lobby](https://github.com/TheTechWiz5305/MirrorVR/wiki/Documentation#lobby)
-* Host Migration
-* Player
-* Basic Networking Functions
+* [Host Migration](https://github.com/TheTechWiz5305/MirrorVR/wiki/Documentation#host-migration)
+* [Player](https://github.com/TheTechWiz5305/MirrorVR/wiki/Documentation#player)
+* [Basic Networking Functions](https://github.com/TheTechWiz5305/MirrorVR/wiki/Documentation#basic-networking-functions)
 
 ### Lobby
 
