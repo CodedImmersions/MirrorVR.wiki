@@ -10,6 +10,9 @@ This is about explaining features, not installing Mirror Vr. You can find the in
 * [Basic Networking Functions](https://github.com/TheTechWiz5305/MirrorVR/wiki/Documentation#basic-networking-functions)
 
 ### Lobby
+
+***
+
 **Creating a room**
 
 Creates a new lobby with a specified code and joins to client to it.
@@ -25,6 +28,7 @@ _Examples:_
 
 * `MirrorVRManager.CreateLobby("Example Lobby");`
 
+***
 
 **Joining a lobby**
 
@@ -41,6 +45,8 @@ _Arguments:_
 
 _Examples:_
 * `MirrorVRManager.JoinLobby("Example Lobby");`
+
+***
 
 ### Host Migration
 
