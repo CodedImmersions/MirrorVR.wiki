@@ -10,6 +10,20 @@ This is about explaining features, not installing Mirror Vr. You can find the in
 * [Basic Networking Functions](https://github.com/TheTechWiz5305/MirrorVR/wiki/Documentation#basic-networking-functions)
 
 ### Lobby
+**Creating a room**
+
+In order to call this method the client needs to be logged in. 
+
+Calling this method while in an active lobby will disconnect the client from the lobby.
+
+_Arguments:_
+1. `string roomcode` _The lobby code of the lobby that will be created._
+
+_Examples:_
+
+`MirrorVRManager.CreateLobby("Example Lobby");`
+
+**Joining a lobby**
 
 ### Host Migration
 
