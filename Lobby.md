@@ -1,3 +1,5 @@
+[<- Back](https://github.com/TheTechWiz5305/MirrorVR/wiki/Documentation)
+
 # Lobby
 
 ## Creating a room
