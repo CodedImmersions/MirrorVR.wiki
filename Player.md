@@ -1,3 +1,5 @@
+# Player
+
 ## Setting the local player's color
 
 This will change the local player's color to the preferred color.
