@@ -202,7 +202,7 @@
 
    ![image](https://github.com/user-attachments/assets/8f2b9304-cc4e-4d95-8a37-bd0098491362)
 
-44. Now one more thing in the Epic Dev Dashboard. Make sure you are still in `Product Settings`, and then go to the `Identity Providers` tab.
+44. Now two more things in the Epic Dev Dashboard. Make sure you are still in `Product Settings`, and then go to the `Identity Providers` tab.
 
 
    ![image](https://github.com/user-attachments/assets/02305f9a-62f5-419e-b5da-a468c576666c)
@@ -218,3 +218,20 @@
 
 
    ![image](https://github.com/user-attachments/assets/28dbbf0e-65d2-41c9-80c8-7ec221c19c7d)
+
+47. Now up where you selected `Identity Providers`, select `Sandboxes`.
+
+
+   ![image](https://github.com/user-attachments/assets/c3ec9219-2541-4f7d-b55f-05690902ca4d)
+
+48. Now go to the `Live` label, and all the way to the right of it, there is a button called `Identity Providers`. Click it.
+
+
+   ![image](https://github.com/user-attachments/assets/68b972d6-cc2d-4f01-a251-9290a090b176)
+
+49. Scroll down in that panel until you find the Oculus header. Click the dropdown and select your app.
+
+
+   ![image](https://github.com/user-attachments/assets/f21855b0-1767-40c2-80d1-f14a48df506d)
+
+50. Now hit the X at the top right, and you are done! Good job!
