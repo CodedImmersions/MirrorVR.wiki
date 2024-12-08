@@ -1,10 +1,18 @@
 [<- Back](https://github.com/TheTechWiz5305/MirrorVR/wiki)
 
 # Mirror VR Installation
+Welcome to the MirrorVR Setup!
+## Dependencies
+- **Newtonsoft.Json**
+  - Make sure you have this installed. To install, go to `Window > Package Manager`, then hit the `+` icon in the top left, then `Add package by name...`, then type in `com.unity.nuget.newtonsoft-json`, and hit `Add` or `Install`.
+- **Unity Version**
+  - The recommended Unity version for MirrorVR is Unity 6+, but you should be able to use this package with no issues if you are on Unity 2021.3.35f1+.
+
+## Installation Steps
 
 1. Download the latest version of [Mirror](https://github.com/MirrorNetworking/Mirror) and put it into your game.
 2. Get the [latest MirrorVR package](https://github.com/TheTechWiz5305/MirrorVR/releases) and put it in your game.
-3. In your Unity Project, go to `Assets/Mirror/Transports/MirrorVR`. That is where the package is located. 
+3. Go to `Assets/MirrorVR` in your Unity Project. That is where the package is located. 
 4. Go inside the `Prefabs` folder, and drag the Network Manager prefab into your scene.
 
  
