@@ -2,6 +2,11 @@
 
 # Mirror VR Installation
 Welcome to the MirrorVR Setup!
+
+> [!IMPORTANT]  
+> **Make sure you delete the PhotonVRManager, Player Spawner, and Voice from your scene before proceeding.**
+
+
 ## Dependencies
 - **Newtonsoft.Json**
   - Make sure you have this installed. To install, go to `Window > Package Manager`, then hit the `+` icon in the top left, then `Add package by name...`, then type in `com.unity.nuget.newtonsoft-json`, and hit `Add` or `Install`.
