@@ -12,6 +12,8 @@ Welcome to the MirrorVR Setup!
   - Make sure you have this installed. To install, go to `Window > Package Manager`, then hit the `+` icon in the top left, then `Add package by name...`, then type in `com.unity.nuget.newtonsoft-json`, and hit `Add` or `Install`.
 - **Unity Version**
   - The recommended Unity version for MirrorVR is Unity 6+, but you should be able to use this package with no issues if you are on Unity 2021.3.35f1+.
+- **Universal Render Pipeline**
+  - It is recommended to have URP installed before installing this package. It's not required, it's just a suggestion.
 
 ## Installation Steps
 
