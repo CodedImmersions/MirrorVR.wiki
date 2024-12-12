@@ -4,7 +4,7 @@
 Welcome to the MirrorVR Setup!
 
 > [!IMPORTANT]  
-> **Make sure you delete the PhotonVRManager, Player Spawner, and Voice from your scene before proceeding.**
+> **Make sure you delete the PhotonVRManager, PhotonVR Player Spawner, PhotonVRVoice, and Voice Logger GameObjects from your scene before proceeding.**
 
 
 ## Dependencies
