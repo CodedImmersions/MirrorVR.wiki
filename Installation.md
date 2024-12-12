@@ -143,7 +143,8 @@ Welcome to the MirrorVR Setup!
    ![image](https://github.com/user-attachments/assets/2fcf3824-a191-4b4d-882f-380f558cbe45)
 
 27. Now put all of your keys into the `MirrorVRManager` script in Unity.
-
+> [!TIP]
+> If you have multiple sandboxes and deployments, make sure you use the `Live` sandbox/deployment.
 
    ![image](https://github.com/user-attachments/assets/e304c5be-adc4-4184-aeb4-e15747fbb36f)
 
