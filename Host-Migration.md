@@ -13,6 +13,9 @@
 ## Functionality
 
 This script will handle host migration for you!
+All you will need to do is attach it to a gameobject under the MirrorVRManager.
+Toggle the setting called `Fetch During Runtime`. This will make it so it will save all the current objects active.
+We are still working on making it better, it may not be smooth.
 
 ## Info
 
