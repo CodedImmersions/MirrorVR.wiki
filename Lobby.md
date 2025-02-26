@@ -4,7 +4,8 @@
 
 ## Creating a room
 
-**WARNING WE STRONGLY RECOMMEND TO NOT USE THIS METHOD, USE `MirrorVRManager.JoinOrCreateLobby` INSTEAD**
+> [!WARNING]
+We recommend to **NOT** use this because it can cause lobby duplicates, use `MirrorVRManager.JoinOrCreateLobby` instead.
 
 Can cause room duplicates.
 
