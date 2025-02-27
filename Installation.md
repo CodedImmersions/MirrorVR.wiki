@@ -15,6 +15,9 @@ Welcome to the MirrorVR Setup!
 - **Universal Render Pipeline**
   - It is recommended to have URP installed before installing this package. It's not required, it's just a suggestion.
 
+> [!TIP]
+> It is recommended to use [OPS Obfuscator Free](https://assetstore.unity.com/packages/tools/utilities/obfuscator-free-89420) with MirrorVR to get the best game security possible for free.
+
 ## Installation Steps
 
 1. Download the latest version of [Mirror](https://github.com/MirrorNetworking/Mirror) and put it into your game.
