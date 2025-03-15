@@ -253,4 +253,16 @@ Welcome to the MirrorVR Setup!
 
    ![image](https://github.com/user-attachments/assets/f21855b0-1767-40c2-80d1-f14a48df506d)
 
-50. Now hit the X at the top right, and you are done! Good job!
+50. Now hit the X at the top right.
+
+
+51. Now go back to your MirrorVRManager, and let's fill in your encryption key.
+
+
+   
+  ![image](https://github.com/user-attachments/assets/8f764689-ea51-4b87-86c7-cd16e7d97e86)
+
+52. Go to [this website](https://generate.plus/en/hex/secret-key) to generate an encryption key. This will be used to initialize Title Storage.
+
+
+53. Fill it into the Encryption Key Field on your MirrorVRManager, and you are done! Good job!
