@@ -16,7 +16,14 @@ Welcome to the MirrorVR Setup!
   - It is recommended to have URP installed before installing this package. It's not required, it's just a suggestion.
 
 > [!TIP]
-> It is recommended to use [OPS Obfuscator Free](https://assetstore.unity.com/packages/tools/utilities/obfuscator-free-89420) with MirrorVR to get the best game security possible for free.
+> It is recommended to use [OPS Obfuscator](https://assetstore.unity.com/packages/tools/utilities/obfuscator-pro-89589) with MirrorVR to get the best game security possible for free.
+
+
+
+> [!CAUTION]
+> If you have any obfuscators, make sure the following namespaces are added to the skipped namespaces list:
+>
+> `Mirror`, `Mirror.VR`, `MetaVoiceChat`, `EpicTransport`
 
 ## Installation Steps
 
